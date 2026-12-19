@@ -2,6 +2,8 @@
   "name": "moa-board",
   "compatibility_date": "2026-12-16",
   // 화면에 필요한 파일만 모은 폴더. schema.sql과 문서는 올리지 않는다.
+  "routes": [{ "pattern": "ohdonghak.dpdns.org", "custom_domain": true }],
+  "workers_dev": true,
   "build": { "command": "rm -rf dist && mkdir dist && cp *.html app.js style.css dist/" },
   "assets": { "directory": "./dist" }
 }
