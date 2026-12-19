@@ -43,6 +43,7 @@
       </label>
       <button id="submit-btn" class="btn btn-primary btn-block">로그인</button>
       <p id="msg" class="msg" hidden></p>
+      <p id="signup-note" class="fine-print" hidden>이메일은 로그인에만 쓰며, 다른 사람에게 보이지 않습니다.</p>
     </form>
   </main>
 
@@ -73,6 +74,7 @@
       submit.textContent = TEXT[mode].button;
       form.password.autocomplete = mode === "signup" ? "new-password" : "current-password";
       msg.hidden = true;
+      document.getElementById("signup-note").hidden = mode !== "signup";
     }
     document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => setMode(b.dataset.mode)));
 
